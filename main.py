@@ -29,6 +29,7 @@ class GameView(arcade.View):
         # variables for the sprite lists
         self.player_list = None
         self.food_list = None
+        self.om_nom = arcade.load_sound("./carrotnom-92106.mp3")
 
         # variable to hold the player sprite
         self.player_sprite = None
@@ -103,10 +104,13 @@ class GameView(arcade.View):
         for food in food_hit_list:
             food.remove_from_sprite_lists()
             self.score += 1
+            arcade.play_sound(self.om_nom, volume=.5)
 
         # update the score display 
         if old_score != self.score:
             self.score_display.text = f"Score: {self.score}"
+
+        
 
 
 def main():
