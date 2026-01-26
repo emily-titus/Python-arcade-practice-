@@ -25,7 +25,7 @@ To recreate the development environment, you need the following software and/or 
 
 I found these websites useful in developing this software:
 
-- [Piskle](https://www.piskelapp.com/p/create/sprite/)
+- [Piskel](https://www.piskelapp.com/p/create/sprite/)
 - [Real Python](https://realpython.com/arcade-python-game-framework/)
 - [Move by Mouse](https://api.arcade.academy/en/latest/example_code/sprite_collect_coins.html#sprite-collect-coins)
 
